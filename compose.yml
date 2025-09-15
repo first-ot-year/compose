@@ -1,13 +1,11 @@
  services:
    api-students:
      build: ./api-students
+     image: carlosangel05/api-students
      ports:
        - 8000:8000
    websimple:
      build: ./websimple
+     image: carlosangel05/websimple
      ports:
        - 8080:80
-   webplantilla:
-     build: ./webplantilla
-     ports:
-       - 8081:80
